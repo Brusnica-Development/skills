@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "geo-audit",
+    "name": "GEO audit",
+    "summary": "Check how visible a website is to ChatGPT, Claude and Perplexity, with evidence for every finding and fixes in your codebase.",
+    "category": "SEO & GEO",
+    "platform": "Claude Code",
+    "version": "1.0.0",
+    "updated": "2026-10-29"
+  },
+  {
+    "slug": "schema-graph",
+    "name": "Schema graph",
+    "summary": "schema.org JSON-LD for a whole site as one connected graph: the organization declared once, every page pointing to it.",
+    "category": "SEO & GEO",
+    "platform": "Claude Code",
+    "version": "1.0.0",
+    "updated": "2026-10-29"
+  }
+]

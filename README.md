@@ -19,7 +19,7 @@ Copy a skill's **whole folder** from `skills/` into your skills directory:
 - one project: `<project>/.claude/skills/<skill-name>/`
 
 ```bash
-git clone https://github.com/brusnica-dev/skills.git brusnica-skills
+git clone https://github.com/Brusnica-Development/skills.git brusnica-skills
 mkdir -p ~/.claude/skills
 cp -R brusnica-skills/skills/geo-audit ~/.claude/skills/
 ```
@@ -41,3 +41,7 @@ Skills run on your computer with your files and network. Read `SKILL.md` and the
 ## Contributing
 
 Each skill is a self-contained folder: `SKILL.md` (frontmatter `name` matching the folder, and a `description`), `README.md`, optional `references/` and `scripts/`. Add it to `catalog.json` and run `python3 scripts/package.py` to rebuild `packages/`.
+
+## License
+
+[MIT](LICENSE). Use, change and share the skills freely; keep the copyright notice.

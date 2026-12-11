@@ -43,5 +43,23 @@
     "platform": "Claude Code",
     "version": "1.0.0",
     "updated": "2026-12-11"
+  },
+  {
+    "slug": "telegram-bot-aiogram",
+    "name": "Telegram bot (aiogram 3)",
+    "summary": "Production Python Telegram bot scaffold with aiogram 3: modular routers, typed callback_data under 64 bytes, safe HTML escaping, FSM and Docker.",
+    "category": "Telegram",
+    "platform": "Claude Code",
+    "version": "1.0.0",
+    "updated": "2026-12-11"
+  },
+  {
+    "slug": "lead-form-action",
+    "name": "Lead form action",
+    "summary": "Resilient Next.js lead-capture pipeline: Server Action + CORS POST /api/lead, honeypot, rate limit, archive-first JSONL, Telegram & Resend fallback.",
+    "category": "Backend & Forms",
+    "platform": "Claude Code",
+    "version": "1.0.0",
+    "updated": "2026-12-11"
   }
 ]

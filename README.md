@@ -8,6 +8,9 @@ Agent skills from [Brusnica Development](https://brusnica.dev), a software studi
 | --- | --- | --- |
 | [GEO audit](skills/geo-audit/) | Checks how visible a website is to ChatGPT, Claude and Perplexity — crawler access, content without JavaScript, entity markup, answer-first copy — with evidence for every finding, and fixes it in your codebase. | [.skill](packages/geo-audit.skill) |
 | [Schema graph](skills/schema-graph/) | Adds schema.org JSON-LD to a whole site as one connected graph: the organization declared once under a stable `@id`, every page pointing to it. | [.skill](packages/schema-graph.skill) |
+| [Next.js i18n SEO](skills/nextjs-i18n-seo/) | Sets up or audits multilingual Next.js App Router + `next-intl` SEO: root default locale, reciprocal `hreflang` + `x-default`, bot-safe redirects and redirect-free `og:image`. | [.skill](packages/nextjs-i18n-seo.skill) |
+| [llms.txt for Next.js](skills/llms-txt-nextjs/) | Generates `/llms.txt` at build time in Next.js App Router directly from your pages' data and messages, with multilingual overview and 200-status link checks. | [.skill](packages/llms-txt-nextjs.skill) |
+| [CSP for analytics](skills/csp-analytics/) | Configures and verifies `Content-Security-Policy` for Umami, Meta Pixel, GA4 and chat widgets so split-host beacons never fail silently. | [.skill](packages/csp-analytics.skill) |
 
 Free browser tools that pair with these skills: [brusnica.dev/en/tools](https://brusnica.dev/en/tools).
 
@@ -36,7 +39,7 @@ Skills run on your computer with your files and network. Read `SKILL.md` and the
 
 ## На русском
 
-Скиллы для Claude от студии [Brusnica Development](https://brusnica.dev): GEO-аудит сайта (как сайт видят ChatGPT, Claude и Perplexity) и микроразметка schema.org связанным графом. Установка — скопировать папку скилла в `~/.claude/skills/` или открыть `.skill`-файл в приложении Claude. Бесплатные онлайн-инструменты в пару к скиллам: [brusnica.dev/tools](https://brusnica.dev/tools).
+Скиллы для Claude от студии [Brusnica Development](https://brusnica.dev): GEO-аудит сайта, микроразметка schema.org связанным графом, мультиязычное SEO в Next.js (`next-intl`), генерация `llms.txt` на сборке и настройка CSP под Umami, Meta Pixel и виджеты. Установка — скопировать папку скилла в `~/.claude/skills/` или открыть `.skill`-файл в приложении Claude. Бесплатные онлайн-инструменты в пару к скиллам: [brusnica.dev/tools](https://brusnica.dev/tools).
 
 ## Contributing
 

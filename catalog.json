@@ -16,5 +16,32 @@
     "platform": "Claude Code",
     "version": "1.0.0",
     "updated": "2026-10-29"
+  },
+  {
+    "slug": "nextjs-i18n-seo",
+    "name": "Next.js i18n SEO",
+    "summary": "Multilingual Next.js App Router + next-intl SEO: default locale at root, reciprocal hreflang with x-default, bot-safe redirects and redirect-free og:image.",
+    "category": "SEO & GEO",
+    "platform": "Claude Code",
+    "version": "1.0.0",
+    "updated": "2026-12-11"
+  },
+  {
+    "slug": "llms-txt-nextjs",
+    "name": "llms.txt for Next.js",
+    "summary": "Build-time /llms.txt route generated from your Next.js site's real content and config, with multilingual support and link verification.",
+    "category": "SEO & GEO",
+    "platform": "Claude Code",
+    "version": "1.0.0",
+    "updated": "2026-12-11"
+  },
+  {
+    "slug": "csp-analytics",
+    "name": "CSP for analytics",
+    "summary": "Strict Content-Security-Policy for Umami, Meta Pixel, GA4 and chat widgets without silent beacon drops or duplicate proxy headers.",
+    "category": "Security & Analytics",
+    "platform": "Claude Code",
+    "version": "1.0.0",
+    "updated": "2026-12-11"
   }
 ]
